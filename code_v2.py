@@ -122,7 +122,7 @@ def main():
                 leave_type = cells[2].inner_text().strip().replace('\n', ' ') 
                 period = cells[3].inner_text().strip()     
                 
-                if department == "AD Data Intelligence":
+                if department in {"AD Data Intelligence", "AD Data Intelligence 직원"}:
                     item_key = f"{name}|{period}|{leave_type}"
                     current_data.append(item_key)
 
